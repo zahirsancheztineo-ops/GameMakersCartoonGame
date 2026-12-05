@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1920
     height: 989
   m_ShowMode: 4
-  m_Title: Project
+  m_Title: Inspector
   m_RootView: {fileID: 2}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -443,7 +443,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 24
+    y: 79
     width: 237
     height: 656
   m_SerializedDataModeController:
@@ -508,8 +508,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 239
-    y: 24
+    x: 238
+    y: 79
     width: 1261
     height: 656
   m_SerializedDataModeController:
@@ -1076,9 +1076,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: -0.13299903, y: 0.8605789, z: -0.28643787, w: -0.3995855}
   m_Size:
-    m_Target: 9.675282
+    m_Target: 13.212568
     speed: 2
-    m_Value: 9.675282
+    m_Value: 13.83515
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1206,7 +1206,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 706
+    y: 761
     width: 1500
     height: 225
   m_SerializedDataModeController:
@@ -1243,14 +1243,15 @@ MonoBehaviour:
   m_LastFolders:
   - Assets
   m_LastFoldersGridSize: -1
-  m_LastProjectPath: C:\Users\Gamer 107\Cartoon Game
+  m_LastProjectPath: C:\Users\Gamer 107\GithubRepos\GameMakersCartoonGame\Cartoon
+    Game
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
-    m_SelectedIDs: 18ae0000
-    m_LastClickedID: 44568
-    m_ExpandedIDs: 0000000026ae0000
+    m_SelectedIDs: 26ae0000
+    m_LastClickedID: 44582
+    m_ExpandedIDs: 0000000026ae000000ca9a3bffffff7f
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1433,8 +1434,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1502
-    y: 24
+    x: 1501
+    y: 79
     width: 418
     height: 907
   m_SerializedDataModeController:
