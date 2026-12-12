@@ -6,6 +6,8 @@ public class Movement : MonoBehaviour
     public float xMove;
     public float yMove;
     public float moveSpeed;
+    public float currentSpeed;
+    public float runSpeed;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -22,9 +24,11 @@ public class Movement : MonoBehaviour
 
         transform.position += new Vector3(xMove, 0, yMove);
 
-        if (Input.GetKeyDown(KeyCode.LeftShift))
+        currentSpeed = moveSpeed;
+        
+        if (Input.GetKey(KeyCode.LeftShift))
         {
-            
+            currentSpeed = runSpeed;
         }
     }
 }
