@@ -34,7 +34,7 @@ public class Rotation : MonoBehaviour
             case rotationTypes.RotateAround:
                 RotateAroundObj(); 
                 break;
-            case (rotationTypes.LookAtObject):
+            case rotationTypes.LookAtObject:
                 LookAtObject(); 
                 break;
 
