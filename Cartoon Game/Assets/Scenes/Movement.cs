@@ -19,8 +19,8 @@ public class Movement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        xMove = Input.GetAxis("Horizontal") * moveSpeed * Time.deltaTime;
-        yMove = Input.GetAxis("Vertical") * moveSpeed * Time.deltaTime;
+        xMove = Input.GetAxis("Horizontal") * currentSpeed * Time.deltaTime;
+        yMove = Input.GetAxis("Vertical") * currentSpeed * Time.deltaTime;
 
         transform.position += new Vector3(xMove, 0, yMove);
 
